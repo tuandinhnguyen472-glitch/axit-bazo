@@ -1,2 +1,2 @@
 # axit-bazo
-Trang web hỗ trợ chuẩn độ axit-
+Trang web hỗ trợ chuẩn độ axit-bazo
